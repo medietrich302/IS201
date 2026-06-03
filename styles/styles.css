@@ -1,0 +1,161 @@
+/* Custom Palettes Matching Layout Style */
+:root {
+    --sidebar-purple-bg: #dbd5ea;  /* Clean pastel purple backdrop */
+    --text-accent-purple: #613494; /* Vivid section deep purple accent */
+    --main-bg-light: #f9f9f9;      /* Crisp light grey background */
+    --dark-charcoal: #2d2d2d;      /* Solid dark body color for accessibility alignment */
+}
+
+body {
+    background-color: #ededed;
+    color: var(--dark-charcoal);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Base Wrapper Card styling overriding default Bootstrap padding edges */
+.resume-wrapper {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Left Sidebar formatting */
+.sidebar-panel {
+    background-color: var(--sidebar-purple-bg);
+    border-right: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.profile-circle {
+    width: 150px;
+    height: 150px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.sidebar-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-accent-purple);
+    letter-spacing: 0.05em;
+    margin-bottom: 1.2rem;
+}
+
+.contact-list li {
+    word-break: break-all;
+}
+
+.contact-list a {
+    color: var(--dark-charcoal);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-list a:hover {
+    color: var(--text-accent-purple);
+    text-decoration: underline;
+}
+
+.sidebar-bullets {
+    padding-left: 1.1rem;
+    margin-bottom: 0;
+}
+
+.sidebar-bullets li {
+    margin-bottom: 0.5rem;
+    color: var(--dark-charcoal);
+}
+
+/* Right Panel Main Body Elements */
+.main-panel {
+    background-color: var(--main-bg-light);
+}
+
+.text-purple {
+    color: var(--text-accent-purple) !important;
+}
+
+.text-purple-subtitle {
+    color: var(--text-accent-purple);
+}
+
+.tracking-wider {
+    letter-spacing: 0.06em;
+}
+
+.tracking-tight {
+    letter-spacing: -0.03em;
+}
+
+.lead-summary {
+    max-width: 650px;
+    font-size: 0.93rem;
+    line-height: 1.55;
+}
+
+/* Grid Separators exactly matching the requested layout image lines */
+.section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-accent-purple);
+    border-bottom: 2px solid var(--text-accent-purple);
+    padding-bottom: 0.25rem;
+    margin-top: 0;
+    margin-bottom: 1.25rem;
+    letter-spacing: 0.02em;
+}
+
+.job-meta-line {
+    font-size: 0.95rem;
+    color: #000000;
+    margin-bottom: 0.4rem;
+}
+
+.sub-detail-line {
+    font-size: 0.9rem;
+}
+
+.badge-gpa {
+    background-color: var(--sidebar-purple-bg);
+    color: var(--text-accent-purple);
+    font-size: 0.8rem;
+    padding: 0.35rem 0.6rem;
+}
+
+.job-bullets {
+    padding-left: 1.25rem;
+    margin-bottom: 0;
+}
+
+.job-bullets li {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 0.4rem;
+}
+
+/* Accessibility skip links targeting screen-readers */
+.skip-link {
+    position: absolute;
+    top: -60px;
+    left: 0;
+    background: var(--text-accent-purple);
+    color: #ffffff;
+    padding: 8px 16px;
+    z-index: 1200;
+    text-decoration: none;
+}
+.skip-link:focus {
+    top: 0;
+}
+
+/* Mobile Layout Tweaks */
+@media (max-width: 767.98px) {
+    .sidebar-panel {
+        border-right: none;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+    .profile-circle {
+        width: 120px;
+        height: 120px;
+    }
+}
